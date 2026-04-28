@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FireRed — AI Photo Editor</title>
+<meta name="description" content="Turn pencil sketches into stunning real photos with AI. Remove backgrounds, upscale, and more.">
+<style>
+  :root{--flame:#FF5A1F;--flame2:#E83E0A;--bg:#FBF8F4;--ink:#1A1612;--ink2:#4A4239;--ink3:#8A8175;--line:#ECE6DC}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+  .container{max-width:980px;margin:0 auto;padding:24px}
+  header{display:flex;align-items:center;gap:12px;padding:12px 0}
+  .logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#FF7A2D,var(--flame),var(--flame2));display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;box-shadow:0 8px 24px rgba(255,90,31,.28)}
+  .brand{font-size:18px;font-weight:700;letter-spacing:-.02em}
+  .brand .dot{color:var(--flame)}
+  nav{margin-left:auto;display:flex;gap:18px}
+  nav a{color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600}
+  nav a:hover{color:var(--flame)}
+  .hero{padding:60px 0 40px;text-align:center}
+  .hero h1{font-size:56px;line-height:1.05;letter-spacing:-.03em;margin:0 0 16px;font-weight:800}
+  .hero h1 .highlight{color:var(--flame)}
+  .hero p{font-size:18px;color:var(--ink2);max-width:580px;margin:0 auto 28px;line-height:1.5}
+  .cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF7A2D,var(--flame),var(--flame2));color:#fff;padding:14px 28px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;box-shadow:0 8px 24px rgba(255,90,31,.28)}
+  .cta:hover{transform:translateY(-1px)}
+  .preview{margin:48px auto;max-width:780px;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(26,22,18,.18)}
+  .preview img{width:100%;display:block}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding:20px 0 60px}
+  .feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+  .feature .ico{width:36px;height:36px;border-radius:10px;background:#FFF4EE;color:var(--flame2);display:flex;align-items:center;justify-content:center;margin-bottom:10px;font-size:18px}
+  .feature h3{margin:0 0 6px;font-size:16px}
+  .feature p{margin:0;color:var(--ink3);font-size:13px;line-height:1.5}
+  footer{text-align:center;padding:32px 0;color:var(--ink3);font-size:13px;border-top:1px solid var(--line)}
+  footer a{color:var(--ink2);text-decoration:none;margin:0 10px}
+  footer a:hover{color:var(--flame)}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🔥</div>
+    <div class="brand">FireRed<span class="dot">.</span></div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Give your photos<br>some <span class="highlight">fire.</span></h1>
+    <p>Turn pencil sketches into stunning real photos. Remove backgrounds, upscale, retouch portraits — all powered by AI. Start free.</p>
+    <a class="cta" href="#download">Coming soon to the App Store</a>
+  </section>
+
+  <div class="preview">
+    <img alt="FireRed before/after" src="hero.png" onerror="this.style.display='none'">
+  </div>
+
+  <section id="features" class="features">
+    <div class="feature"><div class="ico">✨</div><h3>Sketch → Photo</h3><p>Bring pencil sketches to life as photorealistic images.</p></div>
+    <div class="feature"><div class="ico">⤢</div><h3>4× Upscale</h3><p>Boost resolution to crisp HD with detail-preserving AI.</p></div>
+    <div class="feature"><div class="ico">◐</div><h3>Background Remove</h3><p>One-tap clean cutouts — no manual masking.</p></div>
+    <div class="feature"><div class="ico">🎨</div><h3>Style Transfer</h3><p>40+ artistic styles — watercolor, oil, anime, cyberpunk.</p></div>
+    <div class="feature"><div class="ico">👤</div><h3>Portrait Retouch</h3><p>Smooth skin and natural light, while keeping your features.</p></div>
+    <div class="feature"><div class="ico">🌍</div><h3>Multilingual</h3><p>Type prompts in any language — AI handles translation.</p></div>
+  </section>
+</div>
+
+<footer>
+  <a href="privacy.html">Privacy Policy</a>·
+  <a href="terms.html">Terms of Use</a>·
+  <a href="support.html">Support</a>
+  <div style="margin-top:8px">© 2026 FireRed · All rights reserved</div>
+</footer>
+</body>
+</html>

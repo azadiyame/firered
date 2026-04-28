@@ -6,10 +6,12 @@
       "scale" : "1x"
     },
     {
+      "filename" : "before-after 1.png",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
+      "filename" : "before-after 2.png",
       "idiom" : "universal",
       "scale" : "3x"
     }
