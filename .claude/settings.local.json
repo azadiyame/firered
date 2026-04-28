@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project \"FireRed - Photo Editor Pro.xcodeproj\" -scheme \"FireRed - Photo Editor Pro\" -destination 'generic/platform=iOS Simulator' -sdk iphonesimulator -configuration Debug build)",
+      "Bash(xcrun simctl *)",
+      "Bash(open -a Simulator)",
+      "Bash(xcodebuild -project \"FireRed - Photo Editor Pro.xcodeproj\" -scheme \"FireRed - Photo Editor Pro\" -destination 'platform=iOS Simulator,name=iPhone 17' -sdk iphonesimulator -configuration Debug build)",
+      "Bash(sshpass -p 'azad' ssh -o StrictHostKeyChecking=no -o ConnectTimeout=10 -o UserKnownHostsFile=/dev/null root@192.168.68.53 'uname -a && echo \"---\" && which cloudflared 2>&1 && echo \"---\" && \\(systemctl status cloudflared 2>&1 | head -8\\) || echo \"no systemd cloudflared\"')",
+      "Bash(curl -sS -o /dev/null -w \"tunnel→%{http_code} \\(%{time_total}s\\)\\\\n\" --max-time 12 https://species-dense-blanket-printers.trycloudflare.com/)",
+      "Bash(curl -sS --max-time 8 https://species-dense-blanket-printers.trycloudflare.com/sdapi/v1/sd-models)",
+      "Bash(sshpass -p azad ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@192.168.68.53 ' *)",
+      "Bash(sshpass -p 'azad' ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@192.168.68.53 \"curl -sS --max-time 5 http://127.0.0.1:7860/gradio_api/info\")",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \" from PIL import Image import base64, io im = Image.new\\('RGB', \\(256,256\\), \\(180,90,40\\)\\) buf = io.BytesIO\\(\\); im.save\\(buf, format='PNG'\\) print\\(base64.b64encode\\(buf.getvalue\\(\\)\\).decode\\(\\)\\) \")",
+      "Bash(python3 -c \" import json b64 = open\\('/tmp/test_img.b64'\\).read\\(\\).strip\\(\\) print\\(json.dumps\\({'data': [json.dumps\\([b64]\\), 'cinematic golden hour, soft warm light', 0, True, 3.5, 4]}\\)\\) \")",
+      "Bash(curl -sS --max-time 90 -X POST -H 'Content-Type: application/json' -d @/tmp/payload.json https://species-dense-blanket-printers.trycloudflare.com/gradio_api/api/infer)",
+      "Bash(curl -sS --max-time 10 -X POST -H 'Content-Type: application/json' -d '{\"q\":\"sinematik altın ışık, yumuşak gölgeler\",\"source\":\"auto\",\"target\":\"en\",\"format\":\"text\"}' https://translate.argosopentech.com/translate)",
+      "Bash(curl -sS --max-time 8 -X POST -H 'Content-Type: application/json' -d '{\"q\":\"sinematik altın ışık\",\"source\":\"auto\",\"target\":\"en\",\"format\":\"text\"}' https://__TRACKED_VAR__/translate)",
+      "Bash(curl -sS --max-time 8 'https://api.mymemory.translated.net/get?q=sinematik%20alt%C4%B1n%20%C4%B1%C5%9F%C4%B1k%2C%20yumu%C5%9Fak%20g%C3%B6lgeler&langpair=tr|en')",
+      "mcp__Claude_in_Chrome__list_connected_browsers",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__navigate",
+      "Bash(xcodebuild archive *)",
+      "mcp__Claude_in_Chrome__browser_batch",
+      "mcp__Claude_in_Chrome__computer",
+      "Bash(gh auth *)"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+.swiftpm/
+
+# macOS
+.DS_Store
+*.swp
+.idea/
+
+# Build & archive artifacts
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Local secrets / service files
+**/firered_state.json
